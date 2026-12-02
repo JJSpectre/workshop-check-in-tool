@@ -1,5 +1,4 @@
 # JJSpectre
-# Coursework project, UNC Charlotte (Fall 2026)
 #
 # Workshop Check-In Tool
 # Checks students in at the door of a workshop on campus. Compares
