@@ -1,6 +1,6 @@
 # Workshop Check-In Tool
 
-A Python tool for checking students in at the door of a campus tech workshop. It matches each arriving student against the RSVP list, admits walk-ins while seats are open, starts a waitlist once the room is full, and prints an attendance report when check-in ends.
+A Python tool for checking attendees in at the door of a tech workshop. It matches each arriving student against the RSVP list, admits walk-ins while seats are open, starts a waitlist once the room is full, and prints an attendance report when check-in ends.
 
 Built as a Python practice project. The scenario: staff were checking names off a printed list by hand, so names got misspelled, people were counted twice, and nobody knew how many seats were left.
 
